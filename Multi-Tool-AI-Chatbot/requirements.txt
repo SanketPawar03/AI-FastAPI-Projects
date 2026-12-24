@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-groq
+langgraph
+langsmith
+python-dotenv
+pymongo
+openai
+pypdf
+arxiv
+wikipedia
+tavily-python
+pydantic
+jupyter
